@@ -19,7 +19,7 @@
 
 **Condividere**
 - [PDF e PDF per la classe](PDF)
-- [Google Drive (in arrivo)](Google-Drive)
+- [Google Drive](Google-Drive)
 
 **Altro**
 - [Impostazioni](Impostazioni)
