@@ -16,6 +16,7 @@
 - [Grafico di funzione](Grafico-di-funzione)
 - [Funzioni scritte a mano](Scrittura-a-mano-delle-funzioni)
 - [GeoGebra](GeoGebra)
+- [Calcolatrice](Calcolatrice)
 
 **Condividere**
 - [PDF e PDF per la classe](PDF)
